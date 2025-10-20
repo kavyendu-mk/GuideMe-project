@@ -13,6 +13,10 @@ body {
   line-height: 1.6;
 }
 
+h4{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
 
 header {
   display: flex;
@@ -116,6 +120,27 @@ h3 {
   background-color: lightgreen;
   transform: scale(1.05);
 }
+
+
+
+.real-btn {
+  background-color: darkblue;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition: background 0.3s;
+}
+.real-btn:hover {
+  background-color: darkgreen;
+}
+
+
+
 
 
 #search {
